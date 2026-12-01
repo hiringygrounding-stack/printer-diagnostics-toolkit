@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Printer Diagnostics Toolkit — Network Spooler &amp; Troubleshooting Docs</title>
+  <meta name="description" content="Open-source Python network spooler diagnostic CLI and self-service printer troubleshooting reference maintained alongside Live Feed Reviews.">
+  <link rel="canonical" href="https://hiringygrounding-stack.github.io/printer-diagnostics-toolkit/">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #09090b; color: #e4e4e7; max-width: 860px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; }
+    h1, h2 { color: #ffffff; }
+    .card { background: #18181b; border: 1px solid #27272a; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+    a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    code, pre { background: #111113; border: 1px solid #27272a; border-radius: 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    pre { padding: 16px; overflow-x: auto; font-size: 13px; color: #a1a1aa; }
+    code { padding: 2px 6px; font-size: 13px; }
+    .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(99,102,241,0.15); border: 1px solid rgba(99,102,241,0.4); color: #a5b4fc; font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <span class="pill">MIT Open Source &bull; Python 3.9+</span>
+  <h1>Printer Self-Service Diagnostic Toolkit</h1>
+  <p>
+    An automated Python command-line utility for probing wireless laser printers, verifying IPP/JetDirect/LPD ports, and diagnosing hung print spooler queues. Built with technical documentation from <a href="https://www.livefeedreviews.com/">Live Feed Reviews</a> and the <a href="https://www.livefeedreviews.com/solutions">Live Feed Reviews Diagnostic Hub</a>.
+  </p>
+
+  <div class="card">
+    <h2>Quick Diagnostic Commands</h2>
+    <pre>git clone https://github.com/hiringygrounding-stack/printer-diagnostics-toolkit.git
+cd printer-diagnostics-toolkit
+python3 diagnose_printer.py --target 192.168.1.150</pre>
+    <ul>
+      <li><strong>Port 9100 (RAW / JetDirect)</strong>: Direct TCP socket stream verification for laser and thermal printers.</li>
+      <li><strong>Port 631 (IPP / AirPrint)</strong>: Internet Printing Protocol handshakes for macOS, iOS, and Linux CUPS.</li>
+      <li><strong>Port 515 (LPD)</strong>: Legacy Line Printer Daemon queue validation.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Hardware Research &amp; Repair Guides</h2>
+    <p>Explore independent hardware benchmarks, printhead cleaning playbooks, and printer repair-vs-replacement calculators:</p>
+    <ul>
+      <li><a href="https://www.livefeedreviews.com/">Live Feed Reviews — Independent Printer Reviews &amp; Buying Guides</a></li>
+      <li><a href="https://www.livefeedreviews.com/solutions">Self-Service Printer Troubleshooting &amp; Diagnostic Solutions</a></li>
+      <li><a href="https://github.com/hiringygrounding-stack/printer-diagnostics-toolkit">Source Repository on GitHub</a></li>
+    </ul>
+  </div>
+</body>
+</html>
